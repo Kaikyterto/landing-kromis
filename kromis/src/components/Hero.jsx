@@ -4,7 +4,6 @@ import { NAVIGATION_LINKS } from "../constants/navigations";
 const Hero = () => {
   return (
     <section className="relative overflow-hidden bg-zinc-950 pb-20 pt-24 md:pb-32 md:pt-32">
-      {/* EFEITOS DE BRILHO AO FUNDO */}
       <div className="absolute inset-0 z-0 opacity-10">
         <div className="absolute -top-40 -left-40 h-96 w-96 rounded-full bg-fuchsia-500 blur-3xl"></div>
         <div className="absolute top-2/3 -right-40 h-96 w-96 rounded-full bg-purple-600 blur-3xl"></div>
@@ -20,7 +19,7 @@ const Hero = () => {
 
             <p className="mx-auto mt-6 max-w-2xl text-lg text-zinc-300 lg:mx-0 lg:max-w-none">
               Controle agendamentos, finanças, equipe e vendas em uma única
-              plamaforma moderna e fácil de usar. Esqueça as planilhas e foque
+              plataforma moderna e fácil de usar. Esqueça as planilhas e foque
               no que você faz de melhor.
             </p>
 

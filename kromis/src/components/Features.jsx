@@ -41,9 +41,9 @@ const Features = () => {
       ),
     },
     {
-      title: "Catálogo de Produtos",
+      title: "Loja de Produtos",
       description:
-        "Exiba seus produtos e kits de tratamento com preços, descrições detalhadas e botão direto para o carrinho.",
+        "Tenha uma loja virtual com descrições detalhadas e botão direto para o carrinho. Dinheiro cai direto na sua conta",
       icon: (
         <svg
           className="h-6 w-6 text-indigo-400"
